@@ -1,1 +1,7 @@
-Kuroko No Basket Season 1 subtitle ass formatter
+Kuroko No Basket Season 1,2,3 + ova & movie subtitle ass formatter
+
+how to use:
+- extract the subtitle ass from mkv video with ffmpeg `ffmpeg -i "a.mkv" -map 0:s:1 -c:s copy "a.ass"`
+- get the only dialogue teks from a.ass with `extract_ass.py`
+- translate the text
+- inject the translated text to complete subtitle ass format using `inject_ass.py`
